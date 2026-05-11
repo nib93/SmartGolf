@@ -142,16 +142,4 @@ Contributions are welcome! To contribute:
 - [ ] Export statistics to PDF/CSV
 - [ ] Mobile app version
 
-## 📄 License
 
-This project is open source and available under the MIT License.
-
-## 👤 Author
-
-**nib93** - [GitHub Profile](https://github.com/nib93)
-
----
-
-**Happy golfing! 🏌️**
-
-For support or questions, please open an issue on the GitHub repository.
