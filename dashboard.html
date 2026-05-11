@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <div class="logo-wrap">
+        <div class="logo-badge">⛳</div>
+        <div>
+          <div class="logo-title">Smart Golf Companion</div>
+          <div class="logo-subtitle">Track, learn, and improve your golf game.</div>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="tracker.html">Tracker</a>
+        <a href="strategy.html">Strategy</a>
+        <a href="learn.html">Learn</a>
+        <a href="courses.html">Course Catalog</a>
+        <a class="hidden" data-nav-auth="in" href="history.html">History</a>
+        <a class="hidden" data-nav-auth="in" href="dashboard.html">Dashboard</a>
+        <a data-nav-auth="out" href="signin.html">Sign In</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="link-btn hidden" data-nav-auth="in" data-signout>Sign Out</button>
+      </nav>
+      <div data-auth-state></div>
+    </div>
+  </header>
+
+  <main class="page-section">
+    <div class="container">
+      <h1 class="section-title">Dashboard</h1>
+      <p class="section-copy">See your averages, handicap support, score trend, scoring by hole type, and one-click suggestions based on saved rounds.</p>
+      <div id="dashboardSummary"></div>
+      <div class="stats-grid mt-24" id="kpiGrid"></div>
+      <div class="dash-grid mt-24">
+        <section class="card chart-card">
+          <h2>Score trend</h2>
+          <div class="canvas-wrap"><canvas id="trendCanvas" width="560" height="260"></canvas></div>
+        </section>
+        <section class="card list-card">
+          <h2>Scoring by par</h2>
+          <div id="parBreakdown"></div>
+        </section>
+      </div>
+      <section class="mt-24">
+        <div class="inline-actions">
+          <button class="btn" id="generateDashboardSuggestionsBtn">Generate performance insights</button>
+        </div>
+        <div id="dashboardSuggestionWrap" class="mt-18"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="container">© <span data-year></span> Smart Golf Companion</div></footer>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

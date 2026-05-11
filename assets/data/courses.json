@@ -1,0 +1,1840 @@
+{
+  "courses": [
+    {
+      "id": "pine-valley-youth-links",
+      "name": "Pine Valley Youth Links",
+      "location": "San Jose, CA",
+      "description": "Wide landing areas, short-grass run-offs, and a forgiving beginner-friendly routing with smart angles.",
+      "holes": [
+        {
+          "number": 1,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 2,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 3,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 4,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 5,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 6,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 7,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 8,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 9,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 10,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 11,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 12,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 13,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 14,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 15,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 16,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 17,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 18,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        }
+      ],
+      "tees": [
+        {
+          "name": "Forward",
+          "rating": 67.1,
+          "slope": 112,
+          "yards": 6084,
+          "holeYards": [
+            336,
+            483,
+            137,
+            358,
+            363,
+            456,
+            364,
+            148,
+            397,
+            342,
+            473,
+            144,
+            380,
+            367,
+            318,
+            143,
+            473,
+            402
+          ]
+        },
+        {
+          "name": "Regular",
+          "rating": 70.2,
+          "slope": 121,
+          "yards": 6580,
+          "holeYards": [
+            363,
+            522,
+            150,
+            387,
+            392,
+            493,
+            393,
+            162,
+            429,
+            369,
+            511,
+            157,
+            411,
+            397,
+            343,
+            156,
+            511,
+            434
+          ]
+        },
+        {
+          "name": "Championship",
+          "rating": 72.7,
+          "slope": 131,
+          "yards": 7007,
+          "holeYards": [
+            386,
+            555,
+            161,
+            412,
+            417,
+            524,
+            418,
+            174,
+            456,
+            393,
+            544,
+            169,
+            437,
+            422,
+            365,
+            168,
+            544,
+            462
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cypress-dunes-municipal",
+      "name": "Cypress Dunes Municipal",
+      "location": "Monterey, CA",
+      "description": "Coastal wind and low-running approach shots reward thoughtful strategy more than pure power.",
+      "holes": [
+        {
+          "number": 1,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 2,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 3,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 4,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 5,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 6,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 7,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 8,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 9,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 10,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 11,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 12,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 13,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 14,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 15,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 16,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 17,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 18,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        }
+      ],
+      "tees": [
+        {
+          "name": "Forward",
+          "rating": 67.2,
+          "slope": 114,
+          "yards": 6170,
+          "holeYards": [
+            333,
+            495,
+            143,
+            370,
+            338,
+            485,
+            368,
+            150,
+            384,
+            335,
+            505,
+            149,
+            375,
+            370,
+            325,
+            162,
+            478,
+            405
+          ]
+        },
+        {
+          "name": "Regular",
+          "rating": 70.4,
+          "slope": 123,
+          "yards": 6676,
+          "holeYards": [
+            360,
+            535,
+            156,
+            400,
+            366,
+            524,
+            398,
+            165,
+            415,
+            362,
+            545,
+            163,
+            405,
+            400,
+            351,
+            177,
+            516,
+            438
+          ]
+        },
+        {
+          "name": "Championship",
+          "rating": 72.9,
+          "slope": 133,
+          "yards": 7106,
+          "holeYards": [
+            383,
+            569,
+            168,
+            425,
+            389,
+            557,
+            423,
+            177,
+            441,
+            385,
+            580,
+            175,
+            431,
+            425,
+            373,
+            190,
+            549,
+            466
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blue-heron-lakes",
+      "name": "Blue Heron Lakes Golf Club",
+      "location": "Orlando, FL",
+      "description": "Water frames several holes, so club selection and center-green targets are important.",
+      "holes": [
+        {
+          "number": 1,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 2,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 3,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 4,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 5,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 6,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 7,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 8,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 9,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 10,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 11,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 12,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 13,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 14,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 15,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 16,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 17,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 18,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        }
+      ],
+      "tees": [
+        {
+          "name": "Forward",
+          "rating": 67.4,
+          "slope": 116,
+          "yards": 6170,
+          "holeYards": [
+            358,
+            470,
+            139,
+            385,
+            343,
+            470,
+            348,
+            174,
+            371,
+            361,
+            473,
+            150,
+            383,
+            373,
+            337,
+            146,
+            493,
+            396
+          ]
+        },
+        {
+          "name": "Regular",
+          "rating": 70.6,
+          "slope": 125,
+          "yards": 6675,
+          "holeYards": [
+            386,
+            508,
+            152,
+            416,
+            370,
+            508,
+            376,
+            191,
+            401,
+            390,
+            511,
+            164,
+            414,
+            403,
+            364,
+            160,
+            533,
+            428
+          ]
+        },
+        {
+          "name": "Championship",
+          "rating": 73.1,
+          "slope": 135,
+          "yards": 7108,
+          "holeYards": [
+            411,
+            540,
+            163,
+            443,
+            394,
+            540,
+            400,
+            205,
+            427,
+            415,
+            544,
+            176,
+            440,
+            429,
+            387,
+            172,
+            567,
+            455
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desert-canyon-trails",
+      "name": "Desert Canyon Trails",
+      "location": "Scottsdale, AZ",
+      "description": "Firm fairways, elevated greens, and desert waste areas call for disciplined course management.",
+      "holes": [
+        {
+          "number": 1,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 2,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 3,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 4,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 5,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 6,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 7,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 8,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 9,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 10,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 11,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 12,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 13,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 14,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 15,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 16,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 17,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 18,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        }
+      ],
+      "tees": [
+        {
+          "name": "Forward",
+          "rating": 67.5,
+          "slope": 118,
+          "yards": 6166,
+          "holeYards": [
+            345,
+            475,
+            144,
+            369,
+            338,
+            483,
+            361,
+            174,
+            397,
+            350,
+            497,
+            156,
+            361,
+            351,
+            343,
+            153,
+            478,
+            391
+          ]
+        },
+        {
+          "name": "Regular",
+          "rating": 70.7,
+          "slope": 127,
+          "yards": 6672,
+          "holeYards": [
+            373,
+            513,
+            158,
+            399,
+            366,
+            522,
+            390,
+            191,
+            429,
+            378,
+            537,
+            170,
+            390,
+            380,
+            370,
+            167,
+            517,
+            422
+          ]
+        },
+        {
+          "name": "Championship",
+          "rating": 73.3,
+          "slope": 137,
+          "yards": 7105,
+          "holeYards": [
+            397,
+            546,
+            170,
+            424,
+            389,
+            555,
+            415,
+            205,
+            456,
+            402,
+            571,
+            183,
+            415,
+            404,
+            394,
+            180,
+            550,
+            449
+          ]
+        }
+      ]
+    },
+    {
+      "id": "harbor-view-park",
+      "name": "Harbor View Park Course",
+      "location": "Charleston, SC",
+      "description": "Marsh-lined visuals, sea breeze, and generous greens create a balanced public-course test.",
+      "holes": [
+        {
+          "number": 1,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 2,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 3,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 4,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 5,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 6,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 7,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 8,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 9,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 10,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 11,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 12,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 13,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 14,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 15,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 16,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 17,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 18,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        }
+      ],
+      "tees": [
+        {
+          "name": "Forward",
+          "rating": 67.7,
+          "slope": 112,
+          "yards": 6048,
+          "holeYards": [
+            350,
+            478,
+            131,
+            353,
+            358,
+            477,
+            356,
+            158,
+            383,
+            352,
+            492,
+            138,
+            356,
+            354,
+            335,
+            128,
+            466,
+            383
+          ]
+        },
+        {
+          "name": "Regular",
+          "rating": 70.9,
+          "slope": 129,
+          "yards": 6543,
+          "holeYards": [
+            378,
+            517,
+            143,
+            382,
+            387,
+            515,
+            384,
+            173,
+            414,
+            381,
+            531,
+            151,
+            384,
+            383,
+            362,
+            140,
+            504,
+            414
+          ]
+        },
+        {
+          "name": "Championship",
+          "rating": 73.5,
+          "slope": 131,
+          "yards": 6967,
+          "holeYards": [
+            402,
+            550,
+            154,
+            406,
+            412,
+            548,
+            409,
+            186,
+            440,
+            405,
+            565,
+            162,
+            409,
+            407,
+            385,
+            151,
+            536,
+            440
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maple-ridge-golf-club",
+      "name": "Maple Ridge Golf Club",
+      "location": "Denver, CO",
+      "description": "Thinner air means the ball flies farther, so distance control becomes a big scoring factor.",
+      "holes": [
+        {
+          "number": 1,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 2,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 3,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 4,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 5,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 6,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 7,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 8,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 9,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 10,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 11,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 12,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 13,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 14,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 15,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 16,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 17,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 18,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        }
+      ],
+      "tees": [
+        {
+          "name": "Forward",
+          "rating": 67.8,
+          "slope": 114,
+          "yards": 6293,
+          "holeYards": [
+            368,
+            494,
+            158,
+            385,
+            361,
+            460,
+            378,
+            173,
+            386,
+            345,
+            507,
+            150,
+            377,
+            369,
+            330,
+            151,
+            499,
+            402
+          ]
+        },
+        {
+          "name": "Regular",
+          "rating": 71.1,
+          "slope": 121,
+          "yards": 6809,
+          "holeYards": [
+            398,
+            534,
+            173,
+            415,
+            390,
+            497,
+            408,
+            189,
+            417,
+            373,
+            548,
+            165,
+            407,
+            399,
+            356,
+            166,
+            540,
+            434
+          ]
+        },
+        {
+          "name": "Championship",
+          "rating": 73.7,
+          "slope": 133,
+          "yards": 7251,
+          "holeYards": [
+            423,
+            568,
+            186,
+            442,
+            415,
+            529,
+            434,
+            203,
+            444,
+            397,
+            583,
+            177,
+            433,
+            424,
+            379,
+            178,
+            574,
+            462
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stonebridge-meadow-links",
+      "name": "Stonebridge Meadow Links",
+      "location": "Dallas, TX",
+      "description": "Open corridors and crosswinds make shape control and low-trajectory shots useful.",
+      "holes": [
+        {
+          "number": 1,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 2,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 3,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 4,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 5,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 6,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 7,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 8,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 9,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 10,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 11,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 12,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 13,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 14,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 15,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 16,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 17,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 18,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        }
+      ],
+      "tees": [
+        {
+          "name": "Forward",
+          "rating": 68.0,
+          "slope": 116,
+          "yards": 6210,
+          "holeYards": [
+            337,
+            474,
+            162,
+            381,
+            368,
+            470,
+            355,
+            173,
+            404,
+            350,
+            499,
+            162,
+            382,
+            361,
+            326,
+            139,
+            483,
+            384
+          ]
+        },
+        {
+          "name": "Regular",
+          "rating": 71.3,
+          "slope": 123,
+          "yards": 6720,
+          "holeYards": [
+            364,
+            512,
+            178,
+            412,
+            398,
+            508,
+            384,
+            189,
+            436,
+            378,
+            539,
+            178,
+            413,
+            390,
+            352,
+            152,
+            522,
+            415
+          ]
+        },
+        {
+          "name": "Championship",
+          "rating": 73.9,
+          "slope": 135,
+          "yards": 7153,
+          "holeYards": [
+            387,
+            545,
+            191,
+            438,
+            423,
+            540,
+            408,
+            203,
+            464,
+            402,
+            573,
+            191,
+            439,
+            415,
+            375,
+            163,
+            555,
+            441
+          ]
+        }
+      ]
+    },
+    {
+      "id": "silver-pine-reserve",
+      "name": "Silver Pine Golf Reserve",
+      "location": "Portland, OR",
+      "description": "Tree-lined edges, soft turf, and raised greens favor patient play and clean contact.",
+      "holes": [
+        {
+          "number": 1,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 2,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 3,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 4,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 5,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 6,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 7,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 8,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 9,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 10,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 11,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 12,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 13,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 14,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 15,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 16,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 17,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 18,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        }
+      ],
+      "tees": [
+        {
+          "name": "Forward",
+          "rating": 68.1,
+          "slope": 118,
+          "yards": 6099,
+          "holeYards": [
+            338,
+            458,
+            158,
+            362,
+            345,
+            464,
+            341,
+            150,
+            389,
+            358,
+            489,
+            167,
+            371,
+            349,
+            339,
+            130,
+            492,
+            399
+          ]
+        },
+        {
+          "name": "Regular",
+          "rating": 71.5,
+          "slope": 125,
+          "yards": 6596,
+          "holeYards": [
+            365,
+            495,
+            173,
+            391,
+            372,
+            501,
+            368,
+            165,
+            420,
+            386,
+            528,
+            183,
+            401,
+            377,
+            367,
+            142,
+            531,
+            431
+          ]
+        },
+        {
+          "name": "Championship",
+          "rating": 74.1,
+          "slope": 137,
+          "yards": 7027,
+          "holeYards": [
+            388,
+            527,
+            186,
+            416,
+            396,
+            533,
+            392,
+            177,
+            447,
+            411,
+            562,
+            197,
+            427,
+            401,
+            390,
+            153,
+            565,
+            459
+          ]
+        }
+      ]
+    },
+    {
+      "id": "red-rock-valley",
+      "name": "Red Rock Valley Golf Club",
+      "location": "St. George, UT",
+      "description": "Risk-reward carries and canyon backdrops add excitement, especially on the closing stretch.",
+      "holes": [
+        {
+          "number": 1,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 2,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 3,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 4,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 5,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 6,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 7,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 8,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 9,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 10,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 11,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 12,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 13,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 14,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 15,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 16,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 17,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 18,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        }
+      ],
+      "tees": [
+        {
+          "name": "Forward",
+          "rating": 68.3,
+          "slope": 112,
+          "yards": 6122,
+          "holeYards": [
+            351,
+            485,
+            157,
+            362,
+            361,
+            474,
+            348,
+            157,
+            374,
+            344,
+            498,
+            150,
+            365,
+            365,
+            318,
+            137,
+            471,
+            405
+          ]
+        },
+        {
+          "name": "Regular",
+          "rating": 71.6,
+          "slope": 127,
+          "yards": 6622,
+          "holeYards": [
+            380,
+            524,
+            172,
+            391,
+            390,
+            512,
+            376,
+            172,
+            404,
+            371,
+            538,
+            164,
+            394,
+            394,
+            344,
+            150,
+            509,
+            437
+          ]
+        },
+        {
+          "name": "Championship",
+          "rating": 74.3,
+          "slope": 131,
+          "yards": 7051,
+          "holeYards": [
+            404,
+            557,
+            185,
+            416,
+            415,
+            545,
+            400,
+            185,
+            430,
+            395,
+            572,
+            176,
+            419,
+            419,
+            366,
+            161,
+            541,
+            465
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lakeside-ridge",
+      "name": "Lakeside Ridge Golf Course",
+      "location": "Charlotte, NC",
+      "description": "Classic parkland visuals with reachable par 5s and several demanding mid-iron approaches.",
+      "holes": [
+        {
+          "number": 1,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 2,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 3,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 4,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 5,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 6,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 7,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 8,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 9,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 10,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 11,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 12,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 13,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 14,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 15,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        },
+        {
+          "number": 16,
+          "par": 3,
+          "tip": "Center of the green is usually the highest-percentage target."
+        },
+        {
+          "number": 17,
+          "par": 5,
+          "tip": "Think in three shots unless the lie, wind, and carry all favor attacking."
+        },
+        {
+          "number": 18,
+          "par": 4,
+          "tip": "Pick the widest landing zone first, then play the smartest angle in."
+        }
+      ],
+      "tees": [
+        {
+          "name": "Forward",
+          "rating": 68.4,
+          "slope": 114,
+          "yards": 6048,
+          "holeYards": [
+            352,
+            461,
+            149,
+            351,
+            331,
+            457,
+            359,
+            148,
+            378,
+            345,
+            486,
+            160,
+            358,
+            345,
+            336,
+            150,
+            490,
+            392
+          ]
+        },
+        {
+          "name": "Regular",
+          "rating": 71.8,
+          "slope": 129,
+          "yards": 6542,
+          "holeYards": [
+            381,
+            498,
+            163,
+            379,
+            358,
+            494,
+            388,
+            162,
+            408,
+            372,
+            525,
+            175,
+            386,
+            373,
+            363,
+            164,
+            529,
+            424
+          ]
+        },
+        {
+          "name": "Championship",
+          "rating": 74.5,
+          "slope": 133,
+          "yards": 6967,
+          "holeYards": [
+            405,
+            530,
+            175,
+            403,
+            381,
+            525,
+            413,
+            174,
+            434,
+            396,
+            559,
+            188,
+            411,
+            397,
+            386,
+            176,
+            563,
+            451
+          ]
+        }
+      ]
+    }
+  ],
+  "suggestions": {
+    "driving": [
+      "Your driving pattern suggests protecting the first shot more often. On tighter holes, start with a stock tee ball that keeps the next shot simple instead of always choosing maximum distance.",
+      "Build the tee-shot line around the widest landing area, not the prettiest line. A fairway found with a hybrid or 3-wood often saves more strokes than a long miss into rough or trees.",
+      "When misses go both left and right, lower speed first and improve center-face contact. Better strike quality usually tightens dispersion before any major swing change."
+    ],
+    "greens": [
+      "Your GIR pattern points to approach-play gains. Use front, center, and back numbers, then pick the club that finishes pin-high to the middle unless the flag is clearly accessible.",
+      "Track your common miss by club. If a club often finishes short-right, use that pattern to choose a safer target and remove the hardest up-and-down.",
+      "On firm or downwind greens, plan for rollout. On soft or uphill targets, favor more carry and a smoother swing with enough club."
+    ],
+    "putting": [
+      "Your putting numbers suggest speed control should be the first priority. Spend more time on 20- to 40-foot lag drills so three-putts drop before you chase extra makes.",
+      "Inside six feet, commit to face control and start line. A simple gate drill and one repeatable tempo can quickly raise confidence.",
+      "Read long putts from the low side, choose speed first, then choose break. Pace usually controls the result more than trying to find a perfect curve."
+    ],
+    "shortgame": [
+      "Use one dependable chip motion before adding specialty shots. A narrow stance, simple landing spot, and predictable rollout create faster scoring gains.",
+      "Practice one stock pitch with one wedge and three backswing lengths. That gives you a simple distance ladder from 20 to 60 yards.",
+      "When you miss a green, favor the shot that uses the most ground and least risk unless a forced carry is required."
+    ],
+    "courseManagement": [
+      "Build each hole backward: choose the preferred approach number first, then pick the tee club that reaches it with the least danger.",
+      "Aim away from short-sided misses. Leaving the ball on the fat side of the green usually saves more strokes than attacking a tucked flag.",
+      "A smart miss to 25 feet beats a risky line that brings penalty trouble into play."
+    ],
+    "fitness": [
+      "A short dynamic warm-up often helps scoring more than a rushed bucket. Open the hips, rotate the upper back, wake up the shoulders, then make easy swings.",
+      "Late-round contact often fades when tempo gets quick. Reset breathing between shots and keep the same rhythm you used early in the round."
+    ],
+    "mentalGame": [
+      "Commit fully once the club and target are chosen. Indecision creates poor speed and face control.",
+      "Use a one-shot reset after mistakes: name the miss, accept it, and move attention to the next target and lie.",
+      "Judge each hole by decision quality, not only by score. A smart bogey is often better golf than a risky double."
+    ],
+    "par3": [
+      "Par 3 scoring improves when you favor the center section of the green and accept a longer first putt.",
+      "Club to your normal carry, not your perfect strike."
+    ],
+    "par4": [
+      "On par 4s, choose the tee club that opens the approach. A fairway look from farther back is often easier than a blocked wedge from rough.",
+      "Use the widest part of the landing area, then aim for the biggest section of the green."
+    ],
+    "par5": [
+      "Treat most par 5s as three-shot holes unless lie, wind, and carry all agree. Laying up to your best wedge number is often the fastest path to birdie chances.",
+      "Before attacking in two, compare the reward with the worst miss. Water, deep bunkers, or a half-wedge can make the aggressive line expensive."
+    ],
+    "hazards": [
+      "When water or bunkers guard only one side, bias the target away from them. The first goal is removing double bogey from the hole.",
+      "Choose carry numbers with your normal strike in mind. A club that clears only on a perfect swing is usually the wrong club."
+    ],
+    "wedgePlay": [
+      "Distance control inside 120 yards can lower scores quickly. Build three stock wedge lengths and note their carry numbers.",
+      "On wedges, prioritize contact and landing spot over maximum spin."
+    ]
+  }
+}

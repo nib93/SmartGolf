@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learn</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <div class="logo-wrap">
+        <div class="logo-badge">⛳</div>
+        <div>
+          <div class="logo-title">Smart Golf Companion</div>
+          <div class="logo-subtitle">Track, learn, and improve your golf game.</div>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="tracker.html">Tracker</a>
+        <a href="strategy.html">Strategy</a>
+        <a href="learn.html">Learn</a>
+        <a href="courses.html">Course Catalog</a>
+        <a class="hidden" data-nav-auth="in" href="history.html">History</a>
+        <a class="hidden" data-nav-auth="in" href="dashboard.html">Dashboard</a>
+        <a data-nav-auth="out" href="signin.html">Sign In</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="link-btn hidden" data-nav-auth="in" data-signout>Sign Out</button>
+      </nav>
+      <div data-auth-state></div>
+    </div>
+  </header>
+
+  <main class="page-section">
+    <div class="container">
+      <section class="hero-panel learn-hero">
+        <div>
+          <p class="eyebrow">Beginner friendly guide</p>
+          <h1 class="section-title">Learn golf from zero</h1>
+          <p class="section-copy">This page is built for someone who does not know golf yet. It covers vocabulary, hole dimensions, clubs, grip, posture, swing basics, practice methods, etiquette, and video resources.</p>
+        </div>
+        <div class="hero-illustration">
+          <svg viewBox="0 0 320 220" class="golf-svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0%" stop-color="#9ad868"/>
+                <stop offset="100%" stop-color="#4f9f3b"/>
+              </linearGradient>
+            </defs>
+            <rect x="14" y="18" width="292" height="184" rx="28" fill="url(#g1)"/>
+            <ellipse cx="160" cy="118" rx="86" ry="70" fill="#74c657" opacity="0.9"/>
+            <rect x="145" y="42" width="30" height="8" rx="4" fill="#1d3d24"/>
+            <line x1="160" y1="46" x2="160" y2="28" stroke="#ffffff" stroke-width="3"/>
+            <circle cx="160" cy="28" r="8" fill="#1d1d1d" stroke="#fff" stroke-width="3"/>
+            <circle cx="88" cy="155" r="24" fill="#3e8d34"/>
+            <circle cx="232" cy="155" r="24" fill="#3e8d34"/>
+            <path d="M92 120 C118 112 124 92 141 86" stroke="#e6d7b4" stroke-width="14" fill="none" stroke-linecap="round"/>
+            <circle cx="146" cy="84" r="12" fill="#ffffff"/>
+            <path d="M205 126 q18 -24 36 0" stroke="#2f79ff" stroke-width="16" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </section>
+
+      <section class="quick-facts">
+        <div class="fact-box"><strong>18 holes</strong>A standard full round is 18 holes, often split into front 9 and back 9.</div>
+        <div class="fact-box"><strong>14 clubs</strong>The maximum number of clubs allowed in the bag during a round.</div>
+        <div class="fact-box"><strong>4.25 inches</strong>The diameter of the golf hole cup.</div>
+        <div class="fact-box"><strong>Yards</strong>Most golf distances on a course are shown in yards, not feet or meters.</div>
+      </section>
+
+      <section class="learn-grid mt-24">
+        <article class="card lesson-card">
+          <h3>Golf vocabulary</h3>
+          <ul class="clean">
+            <li><strong>Tee box:</strong> where a hole starts.</li>
+            <li><strong>Fairway:</strong> short grass between tee and green.</li>
+            <li><strong>Rough:</strong> thicker grass beside the fairway.</li>
+            <li><strong>Green:</strong> very short grass around the hole.</li>
+            <li><strong>Par:</strong> expected score for a hole.</li>
+            <li><strong>Birdie / Bogey:</strong> one under par / one over par.</li>
+            <li><strong>GIR:</strong> reaching the green in regulation.</li>
+          </ul>
+        </article>
+
+        <article class="card lesson-card">
+          <h3>Common tools and clubs</h3>
+          <ul class="clean">
+            <li><strong>Driver:</strong> longest club, often used from the tee.</li>
+            <li><strong>Fairway wood / Hybrid:</strong> easier long clubs for many beginners.</li>
+            <li><strong>Irons:</strong> used for many full swings into the green.</li>
+            <li><strong>Wedges:</strong> higher-lofted clubs for short shots and bunkers.</li>
+            <li><strong>Putter:</strong> used on the green.</li>
+            <li><strong>Tees, balls, glove, pitch-mark tool:</strong> useful basics for a round.</li>
+          </ul>
+        </article>
+
+        <article class="card lesson-card">
+          <h3>Basic setup and technique</h3>
+          <ul class="clean">
+            <li><strong>Grip:</strong> hold the club lightly enough to stay relaxed but firmly enough to control the face.</li>
+            <li><strong>Posture:</strong> bend from the hips, soft knees, chest over the ball.</li>
+            <li><strong>Alignment:</strong> feet, hips, and shoulders should support the target line.</li>
+            <li><strong>Tempo:</strong> smoother swings usually help beginners make better contact.</li>
+            <li><strong>Finish:</strong> balanced finish often means the motion stayed controlled.</li>
+          </ul>
+        </article>
+
+        <article class="card lesson-card">
+          <h3>Practice methods</h3>
+          <ul class="clean">
+            <li>Start with half-swings and solid contact before trying to hit hard.</li>
+            <li>Practice 3 skills every week: tee shot, short game, and putting.</li>
+            <li>Use one wedge for chip practice first so distance control becomes easier.</li>
+            <li>On the putting green, work more on speed than on making every long putt.</li>
+          </ul>
+        </article>
+
+        <article class="card lesson-card">
+          <h3>Course dimensions and common numbers</h3>
+          <ul class="clean">
+            <li><strong>Par 3:</strong> usually shorter and all about precision.</li>
+            <li><strong>Par 4:</strong> tee shot plus approach are both important.</li>
+            <li><strong>Par 5:</strong> often played as a three-shot hole by beginners.</li>
+            <li>Pin sheets and scorecards often show total yardage plus hole-by-hole yardage.</li>
+          </ul>
+        </article>
+
+        <article class="card lesson-card">
+          <h3>Golf etiquette and beginner rules</h3>
+          <ul class="clean">
+            <li>Be ready when it is your turn and keep pace with the group ahead.</li>
+            <li>Stay quiet while others hit.</li>
+            <li>Repair ball marks on greens and rake bunkers after use.</li>
+            <li>Count all strokes honestly and learn one new rule at a time.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="card lesson-card mt-24">
+        <h2>Simple beginner roadmap</h2>
+        <div class="stack-list">
+          <div class="stack-item"><h3>Step 1</h3><p>Learn the names of the course areas and the clubs in your bag.</p></div>
+          <div class="stack-item"><h3>Step 2</h3><p>Build grip, posture, and balance before you think about power.</p></div>
+          <div class="stack-item"><h3>Step 3</h3><p>Practice short putts, chips, and half-swings so scoring feels easier quickly.</p></div>
+          <div class="stack-item"><h3>Step 4</h3><p>Play simple strategy: fairway first, center green second, avoid hazards.</p></div>
+        </div>
+      </section>
+
+      <section class="mt-24">
+        <div class="section-title-row">
+          <div>
+            <h2 class="section-title">Video tutorials</h2>
+            <p class="section-copy">These cards use thumbnail-style SVG previews and open YouTube search results for the topic when clicked.</p>
+          </div>
+        </div>
+        
+
+<div class="video-grid">
+  <a class="video-card card" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=golf+grip+basics+for+beginners">
+    <div class="video-thumb">
+      <svg viewBox="0 0 320 180" class="video-svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="vg1" x1="0" x2="1">
+            <stop offset="0%" stop-color="#0f5130"/>
+            <stop offset="100%" stop-color="#6ec95d"/>
+          </linearGradient>
+        </defs>
+        <rect width="320" height="180" rx="20" fill="url(#vg1)"/>
+        <circle cx="254" cy="42" r="28" fill="rgba(255,255,255,.22)"/>
+        <path d="M76 138 C100 112, 120 96, 140 86" stroke="#e9d8b4" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <circle cx="149" cy="84" r="8" fill="#fff"/>
+        <circle cx="95" cy="92" r="16" fill="#163e25"/>
+        <path d="M95 108 L95 138" stroke="#163e25" stroke-width="10" stroke-linecap="round"/>
+        <path d="M95 116 L76 134" stroke="#163e25" stroke-width="8" stroke-linecap="round"/>
+        <path d="M95 116 L114 126" stroke="#163e25" stroke-width="8" stroke-linecap="round"/>
+        <path d="M95 138 L80 160" stroke="#163e25" stroke-width="8" stroke-linecap="round"/>
+        <path d="M95 138 L112 158" stroke="#163e25" stroke-width="8" stroke-linecap="round"/>
+        <text x="20" y="36" fill="#fff" font-size="22" font-weight="800">Grip Basics</text>
+      </svg>
+    </div>
+    <div class="video-body"><h3>Grip basics for beginners</h3><p>Lead hand, trail hand, neutral grip, and pressure basics.</p></div>
+  </a>
+
+  <a class="video-card card" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=golf+setup+posture+alignment+beginner">
+    <div class="video-thumb">
+      <svg viewBox="0 0 320 180" class="video-svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="vg2" x1="0" x2="1">
+            <stop offset="0%" stop-color="#103826"/>
+            <stop offset="100%" stop-color="#89d463"/>
+          </linearGradient>
+        </defs>
+        <rect width="320" height="180" rx="20" fill="url(#vg2)"/>
+        <rect x="34" y="122" width="252" height="12" rx="6" fill="rgba(255,255,255,.22)"/>
+        <line x1="78" y1="64" x2="78" y2="134" stroke="#fff" stroke-width="3"/>
+        <line x1="160" y1="44" x2="160" y2="134" stroke="#fff" stroke-width="3"/>
+        <line x1="242" y1="64" x2="242" y2="134" stroke="#fff" stroke-width="3"/>
+        <circle cx="160" cy="90" r="34" fill="rgba(255,255,255,.9)"/>
+        <polygon points="150,72 150,108 182,90" fill="#1a7f45"/>
+        <text x="20" y="36" fill="#fff" font-size="22" font-weight="800">Setup &amp; Alignment</text>
+      </svg>
+    </div>
+    <div class="video-body"><h3>Setup, posture, and alignment</h3><p>Stance width, posture, ball position, and aiming basics.</p></div>
+  </a>
+
+  <a class="video-card card" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=golf+beginner+full+swing+lesson">
+    <div class="video-thumb">
+      <svg viewBox="0 0 320 180" class="video-svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="vg3" x1="0" x2="1">
+            <stop offset="0%" stop-color="#0b4b2a"/>
+            <stop offset="100%" stop-color="#79ca67"/>
+          </linearGradient>
+        </defs>
+        <rect width="320" height="180" rx="20" fill="url(#vg3)"/>
+        <circle cx="206" cy="58" r="10" fill="#fff"/>
+        <path d="M168 118 C200 94, 230 80, 254 64" stroke="#fff" stroke-width="4" fill="none" stroke-dasharray="6 6"/>
+        <circle cx="261" cy="59" r="5" fill="#fff"/>
+        <circle cx="108" cy="72" r="15" fill="#173d24"/>
+        <path d="M108 86 L116 126" stroke="#173d24" stroke-width="10" stroke-linecap="round"/>
+        <path d="M114 102 L146 86" stroke="#173d24" stroke-width="8" stroke-linecap="round"/>
+        <path d="M116 124 L95 154" stroke="#173d24" stroke-width="8" stroke-linecap="round"/>
+        <path d="M116 124 L137 152" stroke="#173d24" stroke-width="8" stroke-linecap="round"/>
+        <text x="20" y="36" fill="#fff" font-size="22" font-weight="800">Full Swing</text>
+      </svg>
+    </div>
+    <div class="video-body"><h3>Beginner full swing lesson</h3><p>Tempo, balance, contact, and simple swing checkpoints.</p></div>
+  </a>
+
+  <a class="video-card card" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=golf+chipping+and+putting+for+beginners">
+    <div class="video-thumb">
+      <svg viewBox="0 0 320 180" class="video-svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="vg4" x1="0" x2="1">
+            <stop offset="0%" stop-color="#0d3f24"/>
+            <stop offset="100%" stop-color="#73c85d"/>
+          </linearGradient>
+        </defs>
+        <rect width="320" height="180" rx="20" fill="url(#vg4)"/>
+        <ellipse cx="160" cy="110" rx="112" ry="46" fill="rgba(255,255,255,.14)"/>
+        <line x1="230" y1="56" x2="230" y2="98" stroke="#fff" stroke-width="3"/>
+        <circle cx="230" cy="54" r="8" fill="#1a1a1a" stroke="#fff" stroke-width="3"/>
+        <circle cx="152" cy="104" r="30" fill="rgba(255,255,255,.88)"/>
+        <polygon points="143,88 143,120 171,104" fill="#1a7f45"/>
+        <text x="20" y="36" fill="#fff" font-size="22" font-weight="800">Short Game</text>
+      </svg>
+    </div>
+    <div class="video-body"><h3>Chipping and putting</h3><p>Short-game drills for contact, landing spot, and speed control.</p></div>
+  </a>
+</div>
+</section>
+
+    </div>
+  </main>
+
+  <footer class="footer"><div class="container">© <span data-year></span> Smart Golf Companion</div></footer>
+  <script src="assets/js/common.js"></script>
+</body>
+</html>

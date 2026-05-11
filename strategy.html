@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Strategy</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <div class="logo-wrap">
+        <div class="logo-badge">⛳</div>
+        <div>
+          <div class="logo-title">Smart Golf Companion</div>
+          <div class="logo-subtitle">Track, learn, and improve your golf game.</div>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="tracker.html">Tracker</a>
+        <a href="strategy.html">Strategy</a>
+        <a href="learn.html">Learn</a>
+        <a href="courses.html">Course Catalog</a>
+        <a class="hidden" data-nav-auth="in" href="history.html">History</a>
+        <a class="hidden" data-nav-auth="in" href="dashboard.html">Dashboard</a>
+        <a data-nav-auth="out" href="signin.html">Sign In</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="link-btn hidden" data-nav-auth="in" data-signout>Sign Out</button>
+      </nav>
+      <div data-auth-state></div>
+    </div>
+  </header>
+
+  <main class="page-section">
+    <div class="container">
+      <section class="hero-panel strategy-hero dark-surface-card">
+        <div>
+          <p class="eyebrow">Advanced decision making</p>
+          <h1 class="section-title">On-course strategy that lowers scores</h1>
+          <p class="section-copy">Use smarter target selection, safer misses, better wedge windows, and clearer risk-versus-reward choices to make more disciplined decisions on the course.</p>
+        </div>
+        <div class="hero-badges">
+          <span class="badge">Target lines</span>
+          <span class="badge">Risk vs reward</span>
+          <span class="badge">Hazard planning</span>
+          <span class="badge">Par 3 / 4 / 5 plans</span>
+        </div>
+      </section>
+
+      <section class="dash-grid mt-24">
+        <article class="card lesson-card dark-surface-card">
+          <h2>Par 3, par 4, and par 5 scoring plans</h2>
+          <div class="stack-list">
+            <div class="stack-item dark-stack-item">
+              <h3>Par 3 plan</h3>
+              <p>Aim for the center section, use reliable carry yardage, and remove the short-side miss whenever possible.</p>
+            </div>
+            <div class="stack-item dark-stack-item">
+              <h3>Par 4 plan</h3>
+              <p>Choose the tee shot that opens the second shot. A fairway look is often more valuable than a shorter but blocked approach.</p>
+            </div>
+            <div class="stack-item dark-stack-item">
+              <h3>Par 5 plan</h3>
+              <p>Treat most par 5s as structured three-shot holes unless lie, wind, and carry all support an aggressive play.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card lesson-card dark-surface-card">
+          <h2>Lie and wind matrix</h2>
+          <div class="matrix-grid">
+            <div class="matrix-cell dark-stack-item"><strong>Fairway</strong><span>Best chance to attack. Use normal launch, carry, and spin expectations.</span></div>
+            <div class="matrix-cell dark-stack-item"><strong>Light rough</strong><span>Expect lower spin and less control. Favor larger, safer targets.</span></div>
+            <div class="matrix-cell dark-stack-item"><strong>Into the wind</strong><span>Take more club and make a smoother swing to control height and curve.</span></div>
+            <div class="matrix-cell dark-stack-item"><strong>Downwind</strong><span>Watch landing and rollout carefully before reducing club.</span></div>
+            <div class="matrix-cell dark-stack-item"><strong>Uphill</strong><span>Play extra carry and expect a slightly steeper landing.</span></div>
+            <div class="matrix-cell dark-stack-item"><strong>Downhill</strong><span>Play less club carefully and respect the landing zone.</span></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="card lesson-card dark-surface-card mt-24">
+        <h2>Smart miss framework</h2>
+        <p class="section-copy">A smart miss is the side that keeps penalty strokes and short-sided recoveries out of play.</p>
+        <ul class="clean">
+          <li>Favor the side that leaves the easiest chip or putt.</li>
+          <li>Protect against penalty areas before chasing a difficult pin.</li>
+          <li>Leave uphill putts whenever possible.</li>
+          <li>Play to the widest landing zone when pressure is high.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="container">© <span data-year></span> Smart Golf Companion</div></footer>
+  <script src="assets/js/common.js"></script>
+</body>
+</html>

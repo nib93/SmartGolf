@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Golf Companion</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <div class="logo-wrap">
+        <div class="logo-badge">⛳</div>
+        <div>
+          <div class="logo-title">Smart Golf Companion</div>
+          <div class="logo-subtitle">Track, learn, and improve your golf game.</div>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="tracker.html">Tracker</a>
+        <a href="strategy.html">Strategy</a>
+        <a href="learn.html">Learn</a>
+        <a href="courses.html">Course Catalog</a>
+        <a class="hidden" data-nav-auth="in" href="history.html">History</a>
+        <a class="hidden" data-nav-auth="in" href="dashboard.html">Dashboard</a>
+        <a data-nav-auth="out" href="signin.html">Sign In</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="link-btn hidden" data-nav-auth="in" data-signout>Sign Out</button>
+      </nav>
+      <div data-auth-state></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy card">
+          
+          <h1>Track scores, learn golf, and plan smarter rounds in one place.</h1>
+          <p>
+            Smart Golf Companion helps players track rounds, review performance trends, and make better on-course decisions through a clean, golfer-focused experience.
+          </p>
+          <div class="hero-actions">
+            <a class="btn secondary" href="tracker.html">Start a round</a>
+            <a class="btn ghost" href="learn.html">Learn the game</a>
+          </div>
+          <div class="metric-grid">
+            <div class="metric-card">
+              <div class="eyebrow">Round strategy</div>
+              <div class="value">Better decisions</div>
+            </div>
+            <div class="metric-card">
+              <div class="eyebrow">Score entry</div>
+              <div class="value">18 holes</div>
+            </div>
+            <div class="metric-card">
+              <div class="eyebrow">Dashboard</div>
+              <div class="value">GIR • FIR</div>
+            </div>
+            <div class="metric-card">
+              <div class="eyebrow">Visual tools</div>
+              <div class="value">Map + trends</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="visual-stack">
+          <div class="mini-map card floaty">
+            <h3>Custom hole preview</h3>
+            <p class="visual-note">Move markers and click any two points to measure an approximate distance without a map API.</p>
+            <div class="hole-map">
+              <div class="hole-path"></div>
+              <div class="green-patch"></div>
+              <div class="tee-box"></div>
+              <div class="bunker b1"></div>
+              <div class="bunker b2"></div>
+              <div class="water-pocket w1"></div>
+              <div class="tree-cluster t1"></div>
+              <div class="tree-cluster t2"></div>
+              <div class="marker flag pin-1"></div>
+              <div class="marker pin-2"></div>
+              <div class="marker pin-3"></div>
+              <div class="marker pin-4"></div>
+              <div class="range-label r1">235 yds</div>
+              <div class="range-label r2">145 yds</div>
+              <div class="range-label r3">12 ft</div>
+            </div>
+          </div>
+          <div class="swing-panel card">
+            
+            <p class="visual-note">A simple home-page animation showing the swing, launch, and finish.</p>
+            <div class="swing-scene" aria-hidden="true">
+              <div class="sky-arc"></div>
+              <div class="green-strip"></div>
+              <div class="hole-cup"></div>
+              <div class="flag-stick"></div>
+              <div class="flag-top"></div>
+              <div class="golfer">
+                <div class="golfer-head"></div>
+                <div class="golfer-body"></div>
+                <div class="golfer-arm arm-back"></div>
+                <div class="golfer-arm arm-front"></div>
+                <div class="club"></div>
+                <div class="golfer-leg leg-left"></div>
+                <div class="golfer-leg leg-right"></div>
+              </div>
+              <div class="flying-ball"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="section-title-row">
+          <div>
+            <h2 class="section-title"></h2>
+            <p class="section-copy">The updated project is styled more cleanly and is more useful for both beginners and returning players.</p>
+          </div>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card card">
+            <div class="feature-icon">🔐</div>
+            <h3>Auth-aware navigation</h3>
+            <p>History and Dashboard stay hidden until a user signs in. Sign-up and sign-in pages also show success and error alerts.</p>
+          </article>
+          <article class="feature-card card">
+            <div class="feature-icon">📝</div>
+            <h3>Smarter scorecard</h3>
+            <p>Par and yardage come from the selected course and tee. Score defaults to par and putts default to 2 so users can edit quickly.</p>
+          </article>
+          <article class="feature-card card">
+            <div class="feature-icon">📊</div>
+            <h3>Advanced stats</h3>
+            <p>Scoring average, GIR %, fairways hit %, putts per round, handicap index, trend chart, and scoring splits by par 3, 4, and 5.</p>
+          </article>
+          <article class="feature-card card">
+            <div class="feature-icon">🧭</div>
+            <h3>Advanced strategy page</h3>
+            <p>Includes pre-round planning, wind and lie adjustments, risk management, safe misses, and hole-type strategy.</p>
+          </article>
+          <article class="feature-card card">
+            <div class="feature-icon">🎯</div>
+            <h3>Suggestion engine</h3>
+            <p>Use saved history to generate focused advice on driving, approach play, putting, short game, and course management.</p>
+          </article>
+          <article class="feature-card card">
+            <div class="feature-icon">📚</div>
+            <h3>Beginner learning hub</h3>
+            <p>Vocabulary, dimensions, golf tools, setup basics, etiquette, techniques, drills, and video search links for complete beginners.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+</main>
+
+  <footer class="footer">
+    <div class="container">© <span data-year></span> Smart Golf Companion</div>
+  </footer>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/index.js"></script>
+</body>
+</html>

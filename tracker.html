@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tracker</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <div class="logo-wrap">
+        <div class="logo-badge">⛳</div>
+        <div>
+          <div class="logo-title">Smart Golf Companion</div>
+          <div class="logo-subtitle">Track, learn, and improve your golf game.</div>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="tracker.html">Tracker</a>
+        <a href="strategy.html">Strategy</a>
+        <a href="learn.html">Learn</a>
+        <a href="courses.html">Course Catalog</a>
+        <a class="hidden" data-nav-auth="in" href="history.html">History</a>
+        <a class="hidden" data-nav-auth="in" href="dashboard.html">Dashboard</a>
+        <a data-nav-auth="out" href="signin.html">Sign In</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="link-btn hidden" data-nav-auth="in" data-signout>Sign Out</button>
+      </nav>
+      <div data-auth-state></div>
+    </div>
+  </header>
+
+  <main class="page-section">
+    <div class="container">
+      <section class="card form-card tracker-page-card">
+        <div class="section-title-row">
+          <div>
+            <h1 class="section-title">Round Tracker</h1>
+            <p class="section-copy">Choose a course and tee, review the hole explorer, then enter hole-by-hole scores with better defaults and styling.</p>
+          </div>
+        </div>
+
+        <div id="trackerNotice"></div>
+
+        <section class="tracker-top-layout">
+          <div class="tracker-left-panel">
+            <div class="form-grid">
+              <label>Course<select id="courseSelect"></select></label>
+              <label>Tee<select id="teeSelect"></select></label>
+              <label>Date<input type="date" id="roundDate"></label>
+              <label>Player Name<input id="playerName" placeholder="Player name"></label>
+            </div>
+
+            <div id="trackerSummary" class="mt-18"></div>
+
+            <div class="inline-actions">
+              <button class="btn" id="buildScorecardBtn">Load Scorecard</button>
+              <a class="btn ghost-btn" href="courses.html">Open course catalog</a>
+            </div>
+
+            <p class="helper mt-18">
+              <strong>Scorecard logic:</strong> Par and Yards are not user inputs. GIR and Fairway Hit are checkboxes. Score starts at par and putts start at 2, and both can be edited by typing or number arrows.
+            </p>
+          </div>
+
+          <div class="tracker-right-panel">
+            <div class="notice info">
+              First review the selected course and tee details, then use the hole explorer below and load the scorecard.
+            </div>
+          </div>
+        </section>
+
+        <section class="measure-panel card tracker-explorer-section mt-24">
+          <h2>Hole explorer + distance tool</h2>
+          <p class="visual-note">Choose a hole, drag the markers, or click any two spots on the hole image to estimate distance.</p>
+
+          <div class="form-grid tracker-hole-select">
+            <label class="full">Hole preview<select id="holeSelect"></select></label>
+          </div>
+
+          <div class="detail-chips mt-18" id="holeMeta"></div>
+          <div class="trackman-hud mt-18" id="trackmanHud"></div>
+          <div class="mt-18 tracker-stage-shell" id="holeStageWrap"></div>
+          <div class="measure-readout" id="measureReadout"></div>
+
+          <div class="hole-insight-grid mt-18">
+            <div class="soft-card hole-insight-box" id="holeStrategyBox"></div>
+            <div class="soft-card hole-insight-box" id="holeLegendBox"></div>
+          </div>
+
+          <div class="club-overlay-panel mt-18 soft-card" id="clubOverlayPanel"></div>
+          <div class="advanced-hole-panel mt-18 soft-card" id="holeAdvancedPanel"></div>
+
+          <p class="helper mt-18" id="holeTip"></p>
+        </section>
+
+        <div id="scorecardWrap" class="hidden mt-24"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="container">© <span data-year></span> Smart Golf Companion</div></footer>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/tracker.js"></script>
+</body>
+</html>

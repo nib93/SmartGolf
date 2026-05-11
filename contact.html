@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <div class="logo-wrap">
+        <div class="logo-badge">⛳</div>
+        <div>
+          <div class="logo-title">Smart Golf Companion</div>
+          <div class="logo-subtitle">Track, learn, and improve your golf game.</div>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="tracker.html">Tracker</a>
+        <a href="strategy.html">Strategy</a>
+        <a href="learn.html">Learn</a>
+        <a href="courses.html">Course Catalog</a>
+        <a class="hidden" data-nav-auth="in" href="history.html">History</a>
+        <a class="hidden" data-nav-auth="in" href="dashboard.html">Dashboard</a>
+        <a data-nav-auth="out" href="signin.html">Sign In</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="link-btn hidden" data-nav-auth="in" data-signout>Sign Out</button>
+      </nav>
+      <div data-auth-state></div>
+    </div>
+  </header>
+
+  <main class="page-section">
+    <div class="container two-col">
+      <section class="card form-card dark-surface-card">
+        <h1 class="section-title">Contact</h1>
+        <form class="form-grid">
+          <label>Name<input placeholder="Enter your name"></label>
+          <label>Email<input type="email" placeholder="Enter your email"></label>
+          <label class="full">Message<textarea placeholder="Share your question or feedback"></textarea></label>
+          <div class="full inline-actions"><button type="button" class="btn" onclick="alert('Thank you. Your message has been recorded for demo purposes.')">Send Message</button></div>
+        </form>
+      </section>
+      <section class="card lesson-card dark-surface-card">
+        <h3>General inquiries</h3>
+        <p class="section-copy">Use this page to submit product feedback, general questions, or portfolio-review comments related to the Smart Golf Companion experience. The contact form is presented as a front-end demo workflow.</p>
+        <div class="detail-chips">
+          <span class="badge">Feedback</span>
+          <span class="badge">Questions</span>
+          <span class="badge">Portfolio demo</span>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="container">© <span data-year></span> Smart Golf Companion</div></footer>
+  <script src="assets/js/common.js"></script>
+</body>
+</html>

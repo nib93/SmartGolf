@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <div class="logo-wrap">
+        <div class="logo-badge">⛳</div>
+        <div>
+          <div class="logo-title">Smart Golf Companion</div>
+          <div class="logo-subtitle">Track, learn, and improve your golf game.</div>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="tracker.html">Tracker</a>
+        <a href="strategy.html">Strategy</a>
+        <a href="learn.html">Learn</a>
+        <a href="courses.html">Course Catalog</a>
+        <a class="hidden" data-nav-auth="in" href="history.html">History</a>
+        <a class="hidden" data-nav-auth="in" href="dashboard.html">Dashboard</a>
+        <a data-nav-auth="out" href="signin.html">Sign In</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button class="link-btn hidden" data-nav-auth="in" data-signout>Sign Out</button>
+      </nav>
+      <div data-auth-state></div>
+    </div>
+  </header>
+
+  <main class="page-section">
+    <div class="container two-col">
+      <section class="card form-card dark-surface-card">
+        <h1 class="section-title">About Smart Golf Companion</h1>
+        <p class="section-copy">Smart Golf Companion is a golf-focused web experience designed to help players track rounds, study performance patterns, explore course information, and build stronger decision-making habits on the course.</p>
+        <ul class="clean">
+          <li>Round tracking with hole-by-hole score entry</li>
+          <li>Performance dashboard with trends and scoring breakdowns</li>
+          <li>Course catalog with tee and yardage information</li>
+          <li>Strategy guidance and beginner learning content</li>
+        </ul>
+      </section>
+      <section class="card form-card dark-surface-card">
+        <h2>Product focus</h2>
+        <p class="section-copy">The experience is organized around practical golf workflows: preparing for a round, tracking performance during play, reviewing results afterward, and improving decision quality over time.</p>
+        <h2>Technology</h2>
+        <ul class="clean">
+          <li>HTML, CSS, and JavaScript</li>
+          <li>LocalStorage for demo account and round persistence</li>
+          <li>JSON-based course data</li>
+          <li>Custom SVG and CSS-based visuals</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="container">© <span data-year></span> Smart Golf Companion</div></footer>
+  <script src="assets/js/common.js"></script>
+</body>
+</html>
